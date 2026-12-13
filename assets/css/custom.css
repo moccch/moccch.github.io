@@ -530,7 +530,38 @@ body {
   }
 }
 
-/* --- Readability pass: paper and publication entries --- */
+/* --- Plain style overrides --- */
+
+:root {
+  --c-bg-warm: #ffffff;
+}
+
+.news-item,
+.paper-entry {
+  animation: none;
+}
+
+.page__content h2,
+.publication-group-label {
+  font-size: 1.15em;
+  color: var(--c-slate);
+  text-transform: none;
+  letter-spacing: 0;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--c-border) !important;
+}
+
+.page__content h2::after,
+.publication-group-label::after {
+  content: none;
+}
+
+.news-item {
+  padding-left: 0;
+  border-left: none;
+  font-size: 0.9em;
+  color: var(--c-text);
+}
 
 .paper-entry {
   padding: 0.9em 0 !important;
@@ -541,12 +572,11 @@ body {
 }
 
 .paper-conference-badge {
-  background: var(--c-teal);
-  color: #ffffff;
-  padding: 0.2em 0.6em;
-  border-radius: 4px;
-  font-size: 0.7em;
-  margin-bottom: 0.5em;
+  color: var(--c-slate);
+  font-size: 0.8em;
+  letter-spacing: 0;
+  text-transform: none;
+  margin-bottom: 0.2em;
 }
 
 .paper-title {
@@ -562,10 +592,6 @@ body {
 .paper-authors strong,
 .publication-authors strong {
   font-weight: 700;
-  text-decoration: underline;
-  text-decoration-color: var(--c-teal);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
 }
 
 .paper-authors small,
@@ -580,37 +606,44 @@ body {
 .paper-venue,
 .publication-venue {
   color: var(--c-slate-light);
-  font-weight: 500;
 }
 
 .paper-highlight {
   color: var(--c-slate);
   font-style: normal;
-  font-weight: 500;
   font-size: 0.84em;
-  padding: 0.5em 0.75em;
-  margin: 0.6em 0;
-  background: rgba(13, 115, 119, 0.07);
-  border-left: 3px solid var(--c-teal);
-  border-radius: 0 4px 4px 0;
+}
+
+.paper-buttons,
+.publication-links {
+  gap: 1.1em;
 }
 
 .paper-buttons a,
-.publication-links a {
-  border-color: var(--c-teal);
+.publication-links a,
+.paper-buttons a:hover,
+.publication-links a:hover {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  color: var(--c-teal) !important;
+  font-size: 0.86em;
+  text-decoration: underline !important;
+  text-underline-offset: 2px;
+  transition: none;
 }
 
 @media (max-width: 768px) {
   .paper-buttons,
   .publication-links {
     flex-direction: row;
-    gap: 0.5em;
+    gap: 1.4em;
   }
 
   .paper-buttons a,
   .publication-links a {
-    flex: 1 1 0;
-    padding: 0.5em 0.75em;
-    font-size: 0.86em;
+    padding: 0.3em 0;
+    font-size: 0.9em;
   }
 }
