@@ -647,3 +647,39 @@ body {
     font-size: 0.9em;
   }
 }
+
+/* --- Publications page proportions --- */
+
+.publications-container {
+  margin-top: 1.4em;
+}
+
+.publication-group {
+  margin-bottom: 2em;
+}
+
+.publication-group-label {
+  font-size: 0.9em;
+  color: var(--c-text-muted);
+  margin-bottom: 0.9em;
+  padding-bottom: 0.35em;
+}
+
+.publication-entry {
+  margin-bottom: 1.1em;
+  padding-bottom: 1.1em;
+  line-height: 1.5;
+}
+
+.publication-title {
+  font-size: 1.08em;
+  margin-bottom: 0.3em;
+}
+
+.publication-venue {
+  margin-bottom: 0.3em;
+}
+
+.publication-links {
+  margin-top: 0.4em;
+}
